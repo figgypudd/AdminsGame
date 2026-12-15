@@ -18,7 +18,7 @@ private:
 
     BaseFacility(int numRooms)
     {
-        vector<string> roomIDs = {"Kitchen", "Lab 1", "Lab 2", "Generator", "Bunk"};
+        vector<string> roomIDs = {"Kitchen", "Lab", "Generator", "Bunk", "Storage", "Armory", "Bridge", "Medbay", "Shuttle Bay", "Cargo Hold"};
         auto rng = std::default_random_engine {};
         shuffle(begin(roomIDs), end(roomIDs), rng);
 
