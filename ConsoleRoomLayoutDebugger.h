@@ -42,7 +42,10 @@ class ConsoleRoomLayoutDebugger
 
         for (auto room: facility->GetContainedRooms())
         {
-            cout << "Room " << index << ": " << room.GetRoomID() << endl;
+            cout << "Room " << index << ": " << room->GetRoomID() << endl;
+            cout << "   Temp: " << dynamic_cast<RoomStateModule*>(room->GetRoomModules()[0])->GetTemperature() << endl;
+            cout << "   Humidity: " << dynamic_cast<RoomStateModule*>(room->GetRoomModules()[0])->GetHumidity() << endl;
+            cout << "   Light Level: " << dynamic_cast<RoomStateModule*>(room->GetRoomModules()[0])->GetLightLevel() << endl << endl;
 
             index++;
         }

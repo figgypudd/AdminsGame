@@ -5,6 +5,7 @@
 #include <random>
 
 #include "BaseRoom.h"
+#include "DerivedRooms/StorageRoom.h"
 
 using namespace std;
 
@@ -12,7 +13,7 @@ class BaseFacility
 {
 private:
 
-    vector<BaseRoom> ContainedRooms;
+    vector<BaseRoom*> ContainedRooms;
 
     public:
 
@@ -24,13 +25,11 @@ private:
 
         for (int i = 0; i < numRooms; i++)
         {
-            BaseRoom room;
-
-            room.SetRoomID(roomIDs[i % roomIDs.size()]);
+            BaseRoom* room = new StorageRoom();
 
             ContainedRooms.push_back(room);
         }   
     }
 
-    vector<BaseRoom> GetContainedRooms() { return ContainedRooms; }
+    vector<BaseRoom*> GetContainedRooms() { return ContainedRooms; }
 };
