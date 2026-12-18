@@ -1,7 +1,7 @@
 #include <iostream>
 
-#include "Rooms/BaseFacility.h"
-#include "Rooms/BaseRoom.h"
+#include "/workspaces/AdminsGame/Code/Rooms/BaseFacility.h"
+#include "/workspaces/AdminsGame/Code/Rooms/BaseRoom.h"
 
 using namespace std;
 
